@@ -28,7 +28,7 @@ Each day's README includes the concepts explored, practical lab exercises, comma
 - Introduction to logic synthesis using Yosys.
 - Generating and examining a gate-level netlist using the SKY130 library.
 
-[View Day 1 README](DAY1/README.md)
+ [Day 1 – Introduction to Verilog RTL Design and Synthesis](Introduction-to-Verilog/README.md)
 
 ### Day 2 – Timing Libraries, Hierarchical Synthesis and Flop Optimization
 
@@ -38,7 +38,7 @@ Each day's README includes the concepts explored, practical lab exercises, comma
 - Studying different flip-flop coding styles.
 - Understanding synchronous and asynchronous reset/set behavior and their synthesis implications.
 
-[View Day 2 README](Day-2/README.md)
+[Day 2 – Timing Libraries, Hierarchical Synthesis and Flop Optimization](Timing-Libraries-Hierarchical-Synthesis/README.md)
 
 ### Day 3 – Combinational and Sequential Optimizations
 
@@ -48,7 +48,7 @@ Each day's README includes the concepts explored, practical lab exercises, comma
 - State optimization, retiming, and sequential cloning.
 - Optimization of unused outputs and redundant register logic.
 
-[View Day 3 README](Day-3/README.md)
+[Day 3 – Combinational and Sequential Optimization](Combinational-Sequential-Optimization/README.md)
 
 ### Day 4 – GLS, Blocking vs. Non-Blocking and Synthesis-Simulation Mismatch
 
@@ -58,7 +58,7 @@ Each day's README includes the concepts explored, practical lab exercises, comma
 - Studying blocking (`=`) and non-blocking (`<=`) assignments.
 - Identifying coding practices that can cause simulation-synthesis mismatches.
 
-[View Day 4 README](Day-4/README.md)
+[Day 4 – GLS, Blocking vs. Non-Blocking and Synthesis-Simulation Mismatch](GLS-Blocking-NonBlocking/README.md)
 
 ### Day 5 – Optimization in Synthesis
 
@@ -69,7 +69,7 @@ Each day's README includes the concepts explored, practical lab exercises, comma
 - Understanding procedural `for` loops and `for generate` constructs.
 - Building repeated hardware structures, including a Ripple Carry Adder.
 
-[View Day 5 README](Day-5/README.md)
+[Day 5 – Optimization in Synthesis](Optimization-in-synthesis/README.md)
 
 ## Tools and Technologies
 
