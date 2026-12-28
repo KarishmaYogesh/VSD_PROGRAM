@@ -669,7 +669,7 @@ These parasitics affect the actual delay and power of a standard cell.
 | Verilog | Logical or functional representation. |
 | SPICE | Transistor-level circuit representation. |
 
-**Screenshot – Cell Design and Characterization**
+**Screenshot – Cell Design**
 
 ![Cell design](Screenshots/06_cell_design.png)
 
