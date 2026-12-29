@@ -509,6 +509,9 @@ List placement logs:
 ```bash
 ls designs/picorv32a/runs/<run_tag>/logs/placement/
 ```
+**Screenshot – Placement**
+
+![Placement](Screenshots/07_placement.png)
 
 ### View Placement Layout in Magic
 
